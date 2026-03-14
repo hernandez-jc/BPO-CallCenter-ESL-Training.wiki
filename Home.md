@@ -86,8 +86,8 @@ CSAT = Customer lifetime value → Retention impact
 ✅ Badges → LinkedIn certification (Area 5: Empowering Learners)
 
 
-## **📍 Navigation**
-[🚀 **Hiring**](Hiring-Pitch) | **☎️ Home** | [🔄 **Pipeline**](Data-Pipeline) | [🎙️ **Phonetics**](Phonetics-Challenges) | [🎮 **Games**](EdTech-Games)
+## 📍 Navigation
+[🚀 **Hiring**](Hiring-Pitch) | [☎️ **Home**](Home) | [🔄 **Pipeline**](Data-Pipeline) | [🎙️ **Phonetics**](Phonetics-Challenges) | [🎮 **Games**](EdTech-Games)
 
 ---
 **Juan C. Hernandez | DigCompEdu Certified | BPO Corporate Training Specialist**
