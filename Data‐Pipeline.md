@@ -25,7 +25,8 @@
 ✅ 85% Gamification Complete
 
 
-## **📍 Navigation**
-[🚀 **Hiring**](Hiring-Pitch) | [☎️ **Home**](Home) | **🔄 Pipeline** | [🎙️ **Phonetics**](Phonetics-Challenges) | [🎮 **Games**](EdTech-Games)
+## 📍 Navigation
+[🚀 **Hiring**](Hiring-Pitch) | [☎️ **Home**](Home) | [🔄 **Pipeline**](Data-Pipeline) | [🎙️ **Phonetics**](Phonetics-Challenges) | [🎮 **Games**](EdTech-Games)
+
 
 
