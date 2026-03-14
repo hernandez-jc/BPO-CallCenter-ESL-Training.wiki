@@ -2,9 +2,9 @@
 © 2026 Juan C. Hernandez | DigCompEdu Certified
 ---
 
-# 🚀 Hiring Pitch - BPO Training Specialist
+# 🚀 Hiring Pitch - BPO Eng / Spa Terminology Specialist
 
-**"DigCompEdu Certified. 1.2M BPO agents. $5M corporate training impact."**
+**"DigCompEdu Certified. BPO agents. $5M BPO Terminology Specialist."**
 
 ## **🎯 WHO THIS IS FOR**
 
