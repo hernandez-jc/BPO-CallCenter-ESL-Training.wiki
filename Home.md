@@ -2,7 +2,7 @@
 © 2026 Juan C. Hernandez | DigCompEdu Certified | Economist | Cambridge CELTA
 ---
 
-# ☎️ BPO-CallCenter ESL Training (DigCompEdu Certified)
+# ☎️ BPO Terminology Specialist
 
 **Corporate bilingual training for BPO agents. DigCompEdu 6-area certification + Economist precision + CompLing datasets.**
 
